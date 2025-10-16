@@ -43,3 +43,18 @@ body{
 .main-color{
     background-color: red;
 }
+@media (max-width:640px) {
+    .bottom{
+        flex-direction: column;
+    }
+    .bottom>span{
+        margin-top: 1em;
+    }
+    #color-b{
+        margin-top: 0;
+    }
+    .main-color{
+    width: 10em;
+    height: 10em;
+    }
+}
